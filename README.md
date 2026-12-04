@@ -1,6 +1,6 @@
-- nom :
-- prénom :
-- URL Netlify :
+- nom : CHAOUI
+- prénom : Arij
+- URL Netlify : tubular-snickerdoodle-ac9b92.netlify.app
 
 # Travail
 
